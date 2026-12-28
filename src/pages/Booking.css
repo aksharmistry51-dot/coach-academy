@@ -1,0 +1,227 @@
+
+/* Booking Page */
+.booking-page {
+  min-height: 80vh;
+  background-color: #f8fafc;
+  padding: 60px 20px;
+}
+
+.booking-container {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.booking-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.booking-heading span {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.booking-heading h1 {
+  color: #172554;
+  font-size: 38px;
+  margin: 14px 0;
+}
+
+.booking-heading p {
+  color: #64748b;
+  font-size: 16px;
+}
+
+/* Progress Steps */
+.booking-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 35px;
+}
+
+.progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+}
+
+.progress-step span {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.progress-step p {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.progress-step.active {
+  color: #2563eb;
+}
+
+.progress-step.active span {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.progress-line {
+  width: 100px;
+  height: 2px;
+  background-color: #cbd5e1;
+  margin: 0 15px 22px;
+}
+
+/* Booking Form */
+.booking-form {
+  background-color: #ffffff;
+  padding: 40px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.booking-form h2 {
+  color: #172554;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.form-description {
+  color: #64748b;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  color: #374151;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #1f2937;
+  background-color: #ffffff;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #2563eb;
+}
+
+/* Form Buttons */
+.booking-next-btn,
+.booking-back-btn {
+  padding: 13px 26px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.booking-next-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.booking-next-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.booking-back-btn {
+  background-color: #e2e8f0;
+  color: #374151;
+}
+
+.booking-form-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .booking-page {
+    padding: 40px 16px;
+  }
+
+  .booking-heading h1 {
+    font-size: 30px;
+  }
+
+  .booking-form {
+    padding: 25px 20px;
+  }
+
+  .booking-form h2 {
+    font-size: 21px;
+  }
+
+  .progress-line {
+    width: 45px;
+    margin-left: 8px;
+    margin-right: 8px;
+  }
+
+  .progress-step p {
+    font-size: 11px;
+  }
+}
+
+/* Step 3: Review Details */
+.review-details {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 24px;
+  margin: 25px 0;
+}
+
+.review-details h3 {
+  color: #172554;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.review-details h3:not(:first-child) {
+  margin-top: 25px;
+}
+
+.review-details p {
+  color: #334155;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere;
+}
+
+.review-details strong {
+  color: #0f172a;
+  font-weight: 700;
+}
